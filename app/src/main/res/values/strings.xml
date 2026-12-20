@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">R India</string>
+    <string name="brand_wordmark">R INDIA</string>
+    <string name="brand_tagline">GLOBAL PRIVATE AVIATION &amp; CONCIERGE</string>
+    <string name="demo_payment_notice">Authorized travel checkout only · No UPI, net banking, or bank linking · Demo cards</string>
+    <string name="aadhaar_privacy_notice">No Aadhaar OTPs or raw Aadhaar numbers are stored on this device.</string>
+    <string name="satellite_hardware_notice">Satellite connectivity requires compatible hardware and an authorized satellite service provider.</string>
+</resources>

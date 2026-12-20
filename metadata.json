@@ -1,0 +1,6 @@
+{
+  "name": "R India",
+  "description": "Global luxury travel, private jet charter, Indian railways, premium black-and-gold travel cards, satellite SOS, and live GPS tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
